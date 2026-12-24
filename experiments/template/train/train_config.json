@@ -1,0 +1,130 @@
+{
+  "name": "TriKeyMorph-Template-Training",
+  "id": 1,
+  "num_gpu": 1,
+  "random_seed": null,
+  "net": {
+    "arch": "TriKeyMorph",
+    "params": {
+      "in_shape": [128, 128, 128],
+      "in_channels": 1,
+      "feat_maps": [32, 64, 128, 256],
+      "num_keypoints": [32, 32, 32, 32],
+      "num_cross_branch_heads": [2, 2, null, null],
+      "pos_types": [
+        "FourierEncoding",
+        "FourierEncoding",
+        "FourierEncoding",
+        "FourierEncoding"
+      ],
+      "skip_connect": "add",
+      "act_type": "ReLU",
+      "keypoints_act_type": "ReLU",
+      "enc_conv_type": "res",
+      "dec_conv_type": "res",
+      "downsample_type": "max",
+      "upsample_type": "interpolate",
+      "norm_type": "InstanceNorm",
+      "weight_keypoints": "power",
+      "use_checkpoint": false
+    }
+  },
+  "train_data": {
+    "fixed_file": "experiments/template/fixed.json",
+    "moving_file": "experiments/template/moving_train.json",
+    "num_classes": 9,
+    "theta_range": 90,
+    "translate_range": 0.2,
+    "scale_range": 0.2,
+    "shear_range": 10,
+    "mode": "bilinear",
+    "padding_mode": "zeros",
+    "batch_size": 1,
+    "num_workers": 4,
+    "pin_memory": true
+  },
+  "val_data": {
+    "fixed_file": "experiments/template/fixed.json",
+    "moving_file": "experiments/template/moving_val.json",
+    "num_classes": 35,
+    "mode": "bilinear",
+    "padding_mode": "zeros",
+    "batch_size": 1,
+    "num_workers": 4,
+    "pin_memory": false
+  },
+  "loss": {
+    "weights": {
+      "total": 1.0,
+      "levels": [0.25, 0.25, 0.25, 0.25]
+    },
+    "params": {
+      "num_classes": 4,
+      "lambda_mse": 1.0,
+      "lambda_ncc": 1.0,
+      "lambda_dice": 1.0
+    }
+  },
+  "energy_regularization": {
+    "weights": {
+      "total": 1,
+      "levels": [0.0, 0.0, 0.0, 1.0]
+    },
+    "params": {
+      "lambda_group_lasso": 0.01
+    }
+  },
+  "metric": {
+    "type": "RegisterMetric",
+    "params": {
+      "use_mse": false,
+      "use_psnr": false,
+      "use_ssim": false,
+      "use_nmi": false,
+      "use_dice": true,
+      "label_dict": {
+        "1": "Caudate",
+        "2": "Cerebellum",
+        "3": "Putamen",
+        "4": "Thalamus"
+      }
+    }
+  },
+  "optimizer": {
+    "type": "AdamW",
+    "args": {
+      "lr": 1e-4,
+      "weight_decay": 1e-4,
+      "amsgrad": true
+    }
+  },
+  "lr_scheduler": {
+    "type": "CosineAnnealingLR",
+    "args": {
+      "T_max": 300,
+      "eta_min": 1e-6
+    }
+  },
+  "solver": {
+    "device": "cuda:0",
+    "reset_data_each_epoch": true,
+    "pretrain": null,
+    "use_amp": false,
+    "use_com": true,
+    "use_compile": false,
+    "warmup_epochs": 30,
+    "num_epochs": 350,
+    "lr_update_epochs": 80,
+    "affine_slope": 300,
+    "resume": {
+      "checkpoint": null,
+      "run_id": null
+    },
+    "val_interval": 100,
+    "log_interval": 20,
+    "save_last_n_epochs": 20,
+    "prefix": "trikeymorph",
+    "save_dir": "/path/to/save",
+    "save_best": true
+  }
+}

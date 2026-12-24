@@ -1,0 +1,77 @@
+[
+  {
+    "id": "OASIS_OAS1_0284_MR1",
+    "image": "/path/to/your/data/OASIS_OAS1_0284_MR1.norm.nii.gz",
+    "segment": "/path/to/your/data/OASIS_OAS1_0284_MR1.seg4.mni152.nii.gz"
+  },
+  {
+    "id": "OASIS_OAS1_0285_MR1",
+    "image": "/path/to/your/data/OASIS_OAS1_0285_MR1.norm.nii.gz",
+    "segment": "/path/to/your/data/OASIS_OAS1_0285_MR1.seg4.mni152.nii.gz"
+  },
+  {
+    "id": "OASIS_OAS1_0286_MR1",
+    "image": "/path/to/your/data/OASIS_OAS1_0286_MR1.norm.nii.gz",
+    "segment": "/path/to/your/data/OASIS_OAS1_0286_MR1.seg4.mni152.nii.gz"
+  },
+  {
+    "id": "OASIS_OAS1_0287_MR1",
+    "image": "/path/to/your/data/OASIS_OAS1_0287_MR1.norm.nii.gz",
+    "segment": "/path/to/your/data/OASIS_OAS1_0287_MR1.seg4.mni152.nii.gz"
+  },
+  {
+    "id": "OASIS_OAS1_0288_MR1",
+    "image": "/path/to/your/data/OASIS_OAS1_0288_MR1.norm.nii.gz",
+    "segment": "/path/to/your/data/OASIS_OAS1_0288_MR1.seg4.mni152.nii.gz"
+  },
+  {
+    "id": "OASIS_OAS1_0289_MR1",
+    "image": "/path/to/your/data/OASIS_OAS1_0289_MR1.norm.nii.gz",
+    "segment": "/path/to/your/data/OASIS_OAS1_0289_MR1.seg4.mni152.nii.gz"
+  },
+  {
+    "id": "OASIS_OAS1_0290_MR1",
+    "image": "/path/to/your/data/OASIS_OAS1_0290_MR1.norm.nii.gz",
+    "segment": "/path/to/your/data/OASIS_OAS1_0290_MR1.seg4.mni152.nii.gz"
+  },
+  {
+    "id": "OASIS_OAS1_0291_MR1",
+    "image": "/path/to/your/data/OASIS_OAS1_0291_MR1.norm.nii.gz",
+    "segment": "/path/to/your/data/OASIS_OAS1_0291_MR1.seg4.mni152.nii.gz"
+  },
+  {
+    "id": "OASIS_OAS1_0292_MR1",
+    "image": "/path/to/your/data/OASIS_OAS1_0292_MR1.norm.nii.gz",
+    "segment": "/path/to/your/data/OASIS_OAS1_0292_MR1.seg4.mni152.nii.gz"
+  },
+  {
+    "id": "OASIS_OAS1_0293_MR1",
+    "image": "/path/to/your/data/OASIS_OAS1_0293_MR1.norm.nii.gz",
+    "segment": "/path/to/your/data/OASIS_OAS1_0293_MR1.seg4.mni152.nii.gz"
+  },
+  {
+    "id": "OASIS_OAS1_0294_MR1",
+    "image": "/path/to/your/data/OASIS_OAS1_0294_MR1.norm.nii.gz",
+    "segment": "/path/to/your/data/OASIS_OAS1_0294_MR1.seg4.mni152.nii.gz"
+  },
+  {
+    "id": "OASIS_OAS1_0295_MR1",
+    "image": "/path/to/your/data/OASIS_OAS1_0295_MR1.norm.nii.gz",
+    "segment": "/path/to/your/data/OASIS_OAS1_0295_MR1.seg4.mni152.nii.gz"
+  },
+  {
+    "id": "OASIS_OAS1_0296_MR1",
+    "image": "/path/to/your/data/OASIS_OAS1_0296_MR1.norm.nii.gz",
+    "segment": "/path/to/your/data/OASIS_OAS1_0296_MR1.seg4.mni152.nii.gz"
+  },
+  {
+    "id": "OASIS_OAS1_0298_MR1",
+    "image": "/path/to/your/data/OASIS_OAS1_0298_MR1.norm.nii.gz",
+    "segment": "/path/to/your/data/OASIS_OAS1_0298_MR1.seg4.mni152.nii.gz"
+  },
+  {
+    "id": "OASIS_OAS1_0299_MR1",
+    "image": "/path/to/your/data/OASIS_OAS1_0299_MR1.norm.nii.gz",
+    "segment": "/path/to/your/data/OASIS_OAS1_0299_MR1.seg4.mni152.nii.gz"
+  }
+]

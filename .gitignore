@@ -1,0 +1,88 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+.eggs/
+dist/
+build/
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.conda/
+
+# Caches and tooling
+.ruff_cache/
+ruff.toml
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+.cache/
+
+# Editors and local agent files
+.vscode/
+.idea/
+.cursor/
+.claude/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets and local env
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+swanlog/
+swanlab/
+runs/
+wandb/
+tensorboard/
+
+# Model weights and checkpoints
+*.ckpt
+*.pt
+*.pth
+*.onnx
+checkpoints/
+save/
+saves/
+
+# Medical imaging and array data
+*.nii
+*.nii.gz
+*.npy
+*.npz
+*.mgh
+*.mgz
+*.dcm
+data/
+datasets/
+
+# Training / testing / evaluation outputs
+outputs/
+results/
+warped/
+*.xlsx
+
+# Jupyter
+*.ipynb_checkpoints
+
+# scripts
+scripts.sh

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "OASIS_OAS1_0323_MR1",
+    "image": "/path/to/your/data/OASIS_OAS1_0323_MR1.norm.nii.gz",
+    "segment": "/path/to/your/data/OASIS_OAS1_0323_MR1.seg35.nii.gz"
+  },
+  {
+    "id": "OASIS_OAS1_0383_MR1",
+    "image": "/path/to/your/data/OASIS_OAS1_0383_MR1.norm.nii.gz",
+    "segment": "/path/to/your/data/OASIS_OAS1_0383_MR1.seg35.nii.gz"
+  },
+  {
+    "id": "OASIS_OAS1_0444_MR1",
+    "image": "/path/to/your/data/OASIS_OAS1_0444_MR1.norm.nii.gz",
+    "segment": "/path/to/your/data/OASIS_OAS1_0444_MR1.seg35.nii.gz"
+  }
+]

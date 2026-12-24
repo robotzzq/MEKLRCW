@@ -1,0 +1,7 @@
+[
+  {
+    "id": "MNI152",
+    "image": "/path/to/your/data/MNI152_T1_1mm_brain_pad_RSP.nii.gz",
+    "segment": "/path/to/your/data/MNI-maxprob-thr50-1mm_pad_RSP_oasis.nii.gz"
+  }
+]

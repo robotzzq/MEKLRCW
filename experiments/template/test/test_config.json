@@ -1,0 +1,33 @@
+{
+  "name": "TriKeyMorph-Template-Test",
+  "use_com": true,
+  "device": "cuda:0",
+  "random_seed": 123,
+  "net": {
+    "arch": "TriKeyMorph",
+    "params": {
+      "in_shape": [128, 128, 128],
+      "in_channels": 1,
+      "feat_maps": [32, 64, 128, 256],
+      "num_keypoints": [32, 32, 32, 32],
+      "num_cross_branch_heads": [2, 2, null, null],
+      "pos_types": [
+        "FourierEncoding",
+        "FourierEncoding",
+        "FourierEncoding",
+        "FourierEncoding"
+      ],
+      "skip_connect": "add",
+      "act_type": "ReLU",
+      "keypoints_act_type": "ReLU",
+      "enc_conv_type": "res",
+      "dec_conv_type": "res",
+      "downsample_type": "max",
+      "upsample_type": "interpolate",
+      "norm_type": "InstanceNorm",
+      "weight_keypoints": "power",
+      "use_checkpoint": false
+    }
+  },
+  "checkpoint": "/path/to/save/checkpoint.ckpt"
+}
