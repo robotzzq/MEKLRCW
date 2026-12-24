@@ -228,20 +228,6 @@ On OASIS-1 template-based registration, the proposed method remains accurate und
 
 Additional quantitative tables, IXI results, and ablation studies are reported in the paper.
 
-## Citation
-
-If you find this work useful, please cite:
-
-```bibtex
-@article{zhao2026multievidence,
-  title   = {Multi-Evidence Keypoint Localization for Robust Affine Medical Image Registration},
-  author  = {Zhao, Zhiqun and Li, Tu and Yang, Guangming and Song, Ling and Ma, Wei},
-  journal = {Pattern Recognition},
-  year    = {2026},
-  note    = {To appear}
-}
-```
-
 ## Acknowledgements
 
 This work was supported in part by the Beijing Natural Science Foundation under Grant Nos. 4254077 and 4252029, and funded by the Open Fund of Beijing Key Laboratory of Interdisciplinary Intelligent Technologies in Sports Medicine and Engineering. Computational experiments were performed using an NVIDIA A100 GPU provided by UnionStrong (Beijing) Technology Co., Ltd.
