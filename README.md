@@ -4,8 +4,6 @@ Official PyTorch implementation of the paper:
 
 > **Multi-Evidence Keypoint Localization for Robust Affine Medical Image Registration**  
 > Zhiqun Zhao, Tu Li, Guangming Yang, Ling Song, and Wei Ma
->
->
 
 This repository provides training, inference, and evaluation code for a keypoint-based affine registration framework. The method improves correspondence reliability during both keypoint localization and affine matrix estimation, and is designed to remain robust under large initial misalignment.
 
